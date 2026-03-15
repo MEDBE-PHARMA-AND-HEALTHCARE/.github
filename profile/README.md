@@ -70,17 +70,6 @@ Phone:
 +91 99884 46774
 
 For inquiries or collaboration opportunities, please contact us through our official communication channels.
-
----
-
-## Organization Repositories
-
-Key repositories maintained in this organization include:
-
-* `medbe-website` – Official MedBe Pharmacy website
-* `medbe-assets` – Media and branding resources
-* `medbe-docs` – Documentation and project guidelines
-
 ---
 
 ## Community Commitment
