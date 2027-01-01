@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" font-family="Parkinsans, Poppins, 'Segoe UI', system-ui, sans-serif">
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#16331a"/><stop offset="1" stop-color="#050806"/></radialGradient></defs>
+<rect width="1200" height="280" rx="24" fill="url(#g)"/>
+<g font-size="17" letter-spacing="3" fill="#6cc04a"><text x="64" y="72">PHONE</text><text x="640" y="72">EMAIL</text></g>
+<g font-size="27" font-weight="600" fill="#f1f6f0"><text x="64" y="116">+91 99884 43038</text><text x="64" y="156">+91 99884 46774</text><text x="640" y="116">medbephy@gmail.com</text></g>
+<text x="64" y="204" font-size="20" fill="#a7b4ab">For inquiries or collaboration, reach us through any of these channels.</text>
+<text x="600" y="250" font-size="17" text-anchor="middle" fill="#a7b4ab">© MedBe Pharma and Healthcare Private Limited</text>
+</svg>

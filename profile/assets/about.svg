@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="Parkinsans, Poppins, 'Segoe UI', system-ui, sans-serif">
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#16331a"/><stop offset="1" stop-color="#050806"/></radialGradient></defs>
+<rect width="1200" height="480" rx="24" fill="url(#g)"/>
+<text x="64" y="76" font-size="18" letter-spacing="4" fill="#6cc04a">WHO WE ARE</text>
+<g font-size="46" font-weight="700" fill="#f1f6f0"><text x="64" y="144">A pharmacy should feel like a neighbour.</text></g>
+<g font-size="25" fill="#a7b4ab"><text x="64" y="198">Someone who remembers you, explains your prescription in plain words,</text><text x="64" y="236">and makes sure your medicines reach you, even when you can’t come in.</text></g>
+<g font-size="22" fill="#a7b4ab"><text x="64" y="312">MedBe Pharma and Healthcare Private Limited is a healthcare-focused pharmacy</text><text x="64" y="346">and medical services provider in Kadavanthra, Kochi, Kerala. We make healthcare</text><text x="64" y="380">more accessible through reliable pharmaceutical services and digital solutions.</text></g>
+</svg>

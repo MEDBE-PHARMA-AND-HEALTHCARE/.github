@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" font-family="Parkinsans, Poppins, 'Segoe UI', system-ui, sans-serif">
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#16331a"/><stop offset="1" stop-color="#050806"/></radialGradient></defs>
+<rect width="1200" height="1100" rx="24" fill="url(#g)"/>
+<text x="64" y="76" font-size="18" letter-spacing="4" fill="#6cc04a">TECHNOLOGY AND IT OPERATIONS</text>
+<text x="64" y="140" font-size="46" font-weight="700" fill="#f1f6f0">The tech behind the counter.</text>
+<g font-size="22" fill="#a7b4ab"><text x="64" y="188">This GitHub organization is the home of MedBe’s technical operations and IT initiatives.</text></g>
+<g fill="#0b130d" stroke="#1d2a20"><rect x="64" y="230" width="524" height="170" rx="18"/><rect x="612" y="230" width="524" height="170" rx="18"/><rect x="64" y="420" width="524" height="170" rx="18"/><rect x="612" y="420" width="524" height="170" rx="18"/><rect x="64" y="610" width="1072" height="140" rx="18"/><rect x="64" y="830" width="1072" height="62" rx="14"/><rect x="64" y="906" width="1072" height="62" rx="14"/><rect x="64" y="982" width="1072" height="62" rx="14"/></g>
+<g font-size="17" letter-spacing="2" fill="#6cc04a"><text x="90" y="268">01</text><text x="638" y="268">02</text><text x="90" y="458">03</text><text x="638" y="458">04</text><text x="90" y="648">05</text><text x="64" y="800">REPOSITORIES</text></g>
+<g font-size="28" font-weight="700" fill="#f1f6f0"><text x="90" y="310">Website and online store</text><text x="638" y="310">Digital healthcare tools</text><text x="90" y="500">Pharmacy management</text><text x="638" y="500">Tools and automation</text><text x="90" y="690">Technical operations</text></g>
+<g font-size="20" fill="#a7b4ab"><text x="90" y="350">medbe.in, its store and journal.</text><text x="638" y="350">Technology that improves</text><text x="638" y="378">the patient experience.</text><text x="90" y="540">Software that supports</text><text x="90" y="568">pharmacy work.</text><text x="638" y="540">In-house software and</text><text x="638" y="568">automated workflows.</text><text x="90" y="726">The day-to-day running of MedBe’s technology.</text></g>
+<g font-size="23" font-weight="600" fill="#f1f6f0"><text x="90" y="869">medbe-website</text><text x="90" y="945">medbe-assets</text><text x="90" y="1021">medbe-docs</text></g>
+<g font-size="21" fill="#a7b4ab"><text x="420" y="869">Official MedBe Pharmacy website</text><text x="420" y="945">Media and branding resources</text><text x="420" y="1021">Documentation and project guidelines</text></g>
+</svg>

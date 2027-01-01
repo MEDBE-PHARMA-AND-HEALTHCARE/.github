@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Parkinsans, Poppins, 'Segoe UI', system-ui, sans-serif">
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#16331a"/><stop offset="1" stop-color="#050806"/></radialGradient></defs>
+<rect width="1200" height="520" rx="24" fill="url(#g)"/>
+<text x="64" y="76" font-size="18" letter-spacing="4" fill="#6cc04a">WHERE WE ARE HEADED</text>
+<text x="64" y="140" font-size="46" font-weight="700" fill="#f1f6f0">Mission and vision.</text>
+<g fill="#0b130d" stroke="#1d2a20"><rect x="64" y="186" width="524" height="286" rx="18"/><rect x="612" y="186" width="524" height="286" rx="18"/></g>
+<g font-size="30" font-weight="700" fill="#6cc04a"><text x="94" y="242">Our mission</text><text x="642" y="242">Our vision</text></g>
+<g font-size="22" fill="#a7b4ab"><text x="94" y="292">To provide safe, affordable and</text><text x="94" y="326">accessible healthcare solutions</text><text x="94" y="360">while using technology to improve</text><text x="94" y="394">patient experience and</text><text x="94" y="428">pharmaceutical services.</text><text x="642" y="292">To become a trusted healthcare</text><text x="642" y="326">partner in our community by</text><text x="642" y="360">combining professional</text><text x="642" y="394">pharmaceutical care with</text><text x="642" y="428">modern digital solutions.</text></g>
+</svg>
