@@ -1,81 +1,68 @@
-# MedBe Pharma and Healthcare Private Limited
+<div align="center">
 
-Welcome to the official GitHub organization for **MedBe Pharma and Healthcare Private Limited**.
+<img src="./assets/hero.svg" width="100%" alt="MedBe Pharmacy, Kadavanthra, Kochi: Care, beyond medicine.">
 
-MedBe is a healthcare-focused pharmacy and medical services provider based in **Kadavanthra, Kochi, Kerala, India**. Our goal is to improve healthcare accessibility through reliable pharmaceutical services and digital healthcare solutions.
+<a href="https://wa.me/919988443038"><img src="./assets/btn-whatsapp.svg" alt="Message a pharmacist on WhatsApp"></a>
+<a href="https://medbe.in"><img src="./assets/btn-site.svg" alt="Visit medbe.in"></a>
+<a href="https://maps.google.com/?q=MedBe+Pharmacy+Kadavanthra+Kochi"><img src="./assets/btn-map.svg" alt="Get directions"></a>
 
----
+</div>
 
-## About MedBe
+<br>
 
-MedBe Pharmacy is committed to delivering:
+Welcome to the official GitHub organization of **MedBe Pharma and Healthcare Private Limited**, a healthcare-focused pharmacy and medical services provider in **Kadavanthra, Kochi, Kerala**. We make healthcare more accessible through reliable pharmaceutical services and digital solutions.
 
-* Genuine and quality medicines
-* Affordable healthcare products
-* Free home delivery services
-* Customer-focused pharmaceutical care
+## Technology and IT operations
 
-We believe that **healthcare should be accessible, reliable, and community-driven**.
+This GitHub organization is the home of MedBe's technical operations and IT initiatives.
 
----
+| Initiative | What it covers |
+| :-- | :-- |
+| **Website and online store** | [medbe.in](https://medbe.in), its [store](https://medbe.in/store) and [journal](https://medbe.in/blog) |
+| **Digital healthcare tools** | Technology that improves the patient experience |
+| **Pharmacy management systems** | Software that supports pharmacy work |
+| **Internal tools and automation** | In-house software and automated workflows |
+| **Technical operations** | The day-to-day running of MedBe's technology |
 
-## Our Mission
+### Repositories
 
-To provide safe, affordable, and accessible healthcare solutions while leveraging technology to improve patient experience and pharmaceutical services.
+| Repository | Purpose |
+| :-- | :-- |
+| `medbe-website` | Official MedBe Pharmacy website |
+| `medbe-assets` | Media and branding resources |
+| `medbe-docs` | Documentation and project guidelines |
 
----
+## At the pharmacy
 
-## Our Vision
+> **A pharmacy should feel like a neighbour.** Someone who remembers you, explains your prescription in plain words, and makes sure your medicines reach you, even on the days you can't come in.
 
-To become a trusted healthcare partner in our community by combining professional pharmaceutical care with modern digital solutions.
+We are committed to genuine and quality medicines, affordable healthcare products, free home delivery and customer-focused pharmaceutical care.
 
----
+<img src="./assets/services.svg" width="100%" alt="Prescription medicines, over-the-counter and wellness products, pharmacist guidance, and free home delivery within 5 km">
 
-## Services
+## Mission and vision
 
-MedBe provides a range of healthcare services including:
+| Our mission | Our vision |
+| :-- | :-- |
+| To provide safe, affordable and accessible healthcare solutions while using technology to improve patient experience and pharmaceutical services. | To become a trusted healthcare partner in our community by combining professional pharmaceutical care with modern digital solutions. |
 
-* Prescription medicines
-* Over-the-counter medicines
-* Health and wellness products
-* Home delivery services
-* Healthcare guidance and support
+## Community commitment
 
----
+MedBe is dedicated to supporting community health initiatives, awareness programs and better access to essential medicines.
 
-## Digital Initiatives
+<img src="./assets/visit.svg" width="100%" alt="Visit us at Tharun Tower, SA Road, Kadavanthra. Opening hours below.">
 
-This GitHub organization hosts the technology and software projects developed for MedBe, including:
+**Address:** Metro Pillar 775, Tharun Tower, Ground Floor, SA Road, Kadavanthra, Kochi, Kerala 682020<br>
+**Hours:** Monday to Saturday 9:00 AM – 11:00 PM · Sunday 10:00 AM – 10:00 PM<br>
+**Phone:** [+91 99884 43038](tel:+919988443038) · [+91 99884 46774](tel:+919988446774)<br>
+**Email:** [medbephy@gmail.com](mailto:medbephy@gmail.com)
 
-* Official MedBe website
-* Digital healthcare tools
-* Pharmacy management systems
-* Internal software tools and automation
+For inquiries or collaboration, reach us through any of these channels.
 
----
+<div align="center">
 
-## Location
+[Website](https://medbe.in) · [About](https://medbe.in/about) · [Store](https://medbe.in/store) · [Journal](https://medbe.in/blog) · [Community](https://medbe.in/community) · [Instagram](https://www.instagram.com/medbe_pharmacy/)
 
-**MedBe Pharmacy**
-Tarun Tower, S.A. Road
-Kadavanthra, Kochi
-Kerala, India – 682020
+<sub>© MedBe Pharma and Healthcare Private Limited</sub>
 
----
-
-## Contact
-
-Phone:
-+91 99884 43038
-+91 99884 46774
-
-For inquiries or collaboration opportunities, please contact us through our official communication channels.
----
-
-## Community Commitment
-
-MedBe is dedicated to supporting community health initiatives, awareness programs, and improving access to essential medicines.
-
----
-
-© MedBe Pharma and Healthcare Private Limited
+</div>
